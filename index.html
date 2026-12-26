@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf5eb"><meta name="description" content="Ритм сердца — интерактивное пространство для дел, дневника и ежедневных практик. Концепция продукта Ирины Поповской.">
+<title>Ритм сердца · Пространство Ирины Поповской</title>
+<link rel="stylesheet" href="assets/style.css">
+<script type="module" src="assets/landing.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="wrap nav">
+<a class="brand" href="./"><span class="brand-icon" aria-hidden="true">✧</span><span>Ритм сердца<small>ИРИНА ПОПОВСКАЯ</small></span></a>
+<nav aria-label="Разделы сайта"><a href="#try">Как работает</a><a href="#inside">Что внутри</a><a href="#access">Доступ</a></nav>
+<a class="button outline top-action" href="platform/">Войти в пространство <span aria-hidden="true">↗</span></a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-inner">
+<p class="eyebrow"><span aria-hidden="true">✦</span> ТВОЙ ДЕНЬ В ТВОЁМ РИТМЕ</p>
+<h1>Оставь в своём<br>дне место <em>для себя.</em></h1>
+<p class="intro">Скажи, что у тебя на день и как ты себя чувствуешь. Собери дела, маленькие паузы и практики в один план, который бережно держит твой ритм.</p>
+<div class="actions"><a class="button" href="platform/">Открыть пространство <span aria-hidden="true">↗</span></a><a class="text-link" href="#try">Попробовать одну фразу <span aria-hidden="true">↓</span></a></div>
+<p class="fine">Без регистрации · Записи остаются в твоём браузере</p>
+</div></section>
+<div class="wrap ribbon"><span aria-hidden="true">✧</span> Дела и забота о себе в одном плане <span aria-hidden="true">✧</span></div>
+<section class="wrap section demo" id="try">
+<div><p class="eyebrow">ОДНА ФРАЗА</p><h2>Что у тебя<br>на душе и в планах?</h2><p>Введи фразу или продиктуй её через микрофон клавиатуры телефона. Посмотри, как дела и пожелания превращаются в понятные шаги.</p><div class="chips" id="examples"><button type="button">У меня много дел</button><button type="button">Хочу тишины</button><button type="button">Хочу больше движения</button></div></div>
+<form class="paper demo-form" id="demo"><label for="phrase">Моя фраза</label><textarea id="phrase" rows="3" maxlength="700" required>Сегодня в 11 созвон, купить цветы, а вечером хочу десять минут тишины.</textarea>
+<button class="button" type="submit">Собрать мой день <span aria-hidden="true">✦</span></button>
+<div id="result" class="result" aria-live="polite"></div>
+<a class="text-link" id="carry" hidden href="platform/">Продолжить в планере ↗</a></form>
+</section>
+<section class="inside section" id="inside"><div class="wrap">
+<p class="eyebrow">ТВОЁ ПРОСТРАНСТВО</p><h2>Всё, что помогает<br> <em>возвращаться к себе.</em></h2>
+<div class="feature-grid">
+<article class="paper"><span class="symbol">☼</span><h3>Мой день</h3><p>Дела, паузы и время для себя. Составь план на сегодня или загляни в любой день недели.</p><a class="text-link" href="platform/">Открыть день ↗</a></article>
+<article class="paper"><span class="symbol">❋</span><h3>Живые практики</h3><p>Короткие упражнения для тишины, ясности и внутренней опоры. Начни с одной минуты.</p><a class="text-link" href="platform/#practices">Выбрать практику ↗</a></article>
+<article class="paper"><span class="symbol">✎</span><h3>Дневник сердца</h3><p>Запиши, что чувствуешь, что хочешь сохранить и за что благодарна сегодня.</p><a class="text-link" href="platform/#journal">Открыть дневник ↗</a></article>
+<article class="paper"><span class="symbol">✧</span><h3>Моя карта жизни</h3><p>Восемь сфер, чтобы заметить, где уже есть опора и чему хочется уделить внимание.</p><a class="text-link" href="platform/#map">Посмотреть карту ↗</a></article>
+<article class="paper"><span class="symbol">♧</span><h3>Древо жизни</h3><p>Важные события и маленькие победы, которые складываются в твою личную историю.</p><a class="text-link" href="platform/#tree">Добавить момент ↗</a></article>
+<article class="paper"><span class="symbol">☾</span><h3>21 день к себе</h3><p>Три недели маленьких шагов. Можно двигаться в своём темпе и возвращаться после паузы.</p><a class="text-link" href="platform/#path">Начать путь ↗</a></article>
+</div></div></section>
+<section class="wrap section access" id="access">
+<div><p class="eyebrow">ДОСТУП К ПРОСТРАНСТВУ</p><h2>Начни с одного дня.</h2><p>Открой демо, составь свой первый план и попробуй практику. Все инструменты прототипа доступны бесплатно.</p><a class="button" href="platform/">Попробовать сейчас ↗</a></div>
+<div class="paper offer"><p class="eyebrow">ПРЕДЛОЖЕНИЕ ДЛЯ БУДУЩЕГО ЗАПУСКА</p><h3>Ритм сердца</h3><p class="price">2 490 ₽ <small>разово</small></p><p>Предлагаемая цена за полную версию с авторскими практиками Ирины. Оплата на демо не подключена.</p></div>
+</section>
+<section class="wrap section faq"><h2>Пара вопросов</h2>
+<details><summary>Нужен ли аккаунт?</summary><p>Нет. Демо открывается сразу. Записи хранятся в этом браузере, поэтому для переноса на другое устройство скачай копию из раздела «Данные».</p></details>
+<details><summary>Как работает разбор фразы?</summary><p>Планер выделяет время, задачи, покупки и сигналы для паузы по простым правилам. Результат можно проверить, выбрать нужное и добавить в день.</p></details>
+<details><summary>Можно ли услышать практики голосом Ирины?</summary><p>Сейчас практики доступны в тексте. Голосовые записи Ирины можно добавить после согласования программы.</p></details>
+</section>
+</main>
+<footer><div class="wrap nav"><a class="brand" href="./"><span class="brand-icon" aria-hidden="true">✧</span>Ритм сердца</a><p>Рабочий прототип для обсуждения</p><a class="text-link" href="https://t.me/magic_power_love" rel="noreferrer">Канал Ирины ↗</a></div></footer>
+</body></html>
