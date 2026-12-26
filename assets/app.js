@@ -27,7 +27,7 @@ let practiceIndex = 0;
 let pathIndex = 0;
 let timerId;
 let draft = '';
-try { draft = sessionStorage.getItem('heart-demo-draft') || ''; sessionStorage.removeItem('heart-demo-draft'); } catch {}
+try { draft = sessionStorage.getItem('heart-plan-draft') || ''; sessionStorage.removeItem('heart-plan-draft'); } catch {}
 const view = () => location.hash.slice(1) || 'today';
 const id = () => crypto.randomUUID();
 const day = () => state.days[selected] ??= {mood:'',tasks:[],light:false};

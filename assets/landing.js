@@ -1,5 +1,5 @@
 import {parsePhrase,dayKey,shortDate,itemPreview,examples,make} from './core.js';
-const form = document.querySelector('#demo');
+const form = document.querySelector('#planner');
 const input = document.querySelector('#phrase');
 const output = document.querySelector('#result');
 const carry = document.querySelector('#carry');
@@ -13,10 +13,10 @@ form.addEventListener('submit',event=>{
   const items = parsePhrase(input.value,dayKey());
   output.replaceChildren();
   if (!items.length) { output.append(make('p','Добавь чуть больше деталей о своём дне.','small')); carry.hidden=true; return; }
-  output.append(make('p','Так может выглядеть твой план','date-label'));
+  output.append(make('p','Твой план на день','date-label'));
   items.forEach(item=>itemPreview(output,item,shortDate(item.date)));
   carry.hidden=false;
 });
 carry.addEventListener('click',()=>{
-  try { sessionStorage.setItem('heart-demo-draft',input.value); } catch {}
+  try { sessionStorage.setItem('heart-plan-draft',input.value); } catch {}
 });
